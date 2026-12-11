@@ -1,0 +1,30 @@
+{
+    "_id": "7f3c9a2e-4b1d-4e8a-9c2f-1a6b8d3e5f01",
+    "codigo_periodo": "2026-3-PAC",
+    "anio": 2026,
+    "pac": 3,
+    "nombre": "III Período Académico 2026",
+    "estado": "abierto",
+    "fechas": {
+        "apertura": "2026-11-16T08:00:00Z",
+        "cierre": "2026-11-30T23:59:59Z",
+        "publicacion_resultados": "2026-12-10T08:00:00Z"
+    },
+    "reglas": {
+        "es_obligatoria_para_ver_nota": true,
+        "porcentaje_minimo_participacion": 40,
+        "minimo_respuestas_para_publicar": 5,
+        "escala_minima": 1,
+        "escala_maxima": 5
+    },
+    "instrumentos_por_modalidad": [
+        {
+        "modalidad": "presencial",
+        "id_instrumento": "b91d4f20-8c3e-4a7b-9d12-55e6a7c8b901"
+        },
+        {
+        "modalidad": "virtual",
+        "id_instrumento": "e4a2c810-1f5b-4d9c-8e3a-77b1d2f4a602"
+        }
+    ]
+}
