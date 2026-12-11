@@ -1,0 +1,52 @@
+{
+    "_id": "b91d4f20-8c3e-4a7b-9d12-55e6a7c8b901",
+    "codigo_instrumento": "UNAH-PRES-2026",
+    "nombre": "Instrumento Institucional de Evaluación Docente - Presencial",
+    "version": 1,
+    "activo": true,
+    "escala": {
+        "min": 1,
+        "max": 5,
+        "etiquetas": {
+        "1": "Nunca / Totalmente en desacuerdo",
+        "2": "Casi nunca",
+        "3": "A veces",
+        "4": "Casi siempre",
+        "5": "Siempre / Totalmente de acuerdo"
+        }
+    },
+    "dimensiones": [
+        {
+        "codigo_dimension": "DIM-01",
+        "nombre": "Planificación y Didáctica",
+        "peso_dimension": 0.30,
+        "preguntas": [
+            {
+            "codigo": "P1",
+            "enunciado": "Presentó y cumplió el sílabo o programación didáctica al inicio del período.",
+            "tipo": "escala_likert",
+            "obligatoria": true
+            },
+            {
+            "codigo": "P2",
+            "enunciado": "Explica los contenidos con claridad y los relaciona con ejemplos prácticos.",
+            "tipo": "escala_likert",
+            "obligatoria": true
+            }
+        ]
+        },
+        {
+        "codigo_dimension": "DIM-02",
+        "nombre": "Evaluación y Retroalimentación",
+        "peso_dimension": 0.35,
+        "preguntas": [
+            {
+            "codigo": "P3",
+            "enunciado": "Entrega las calificaciones y revisiones dentro de los plazos establecidos.",
+            "tipo": "escala_likert",
+            "obligatoria": true
+            }
+        ]
+        }
+    ]
+}

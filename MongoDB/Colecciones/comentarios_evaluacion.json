@@ -1,0 +1,15 @@
+{
+    "_id": "9a1f6c4e-2b8d-4e3a-a7c1-5d8e0f2b4c66",
+    "id_evaluacion": "3c8e2a19-7d4b-4f0e-8b1a-6c5d9e2f4a11",
+    "id_periodo": "7f3c9a2e-4b1d-4e8a-9c2f-1a6b8d3e5f01",
+    "codigo_periodo": "2026-3-PAC",
+    "id_centro_regional": "a4d91c72-3e8b-4f1a-9c6d-2b7e4f8a1033",
+    "id_facultad": "c81e5b34-9a2d-4c7e-8f1b-6d3a9e5c2044",
+    "codigo_clase": "IS-501",
+    "id_seccion": "d2f74a91-6b3c-4e8d-9a2f-1c5e7b3d8055",
+    "id_docente": "f19b6d83-2c7e-4a5b-8d9f-3e1a7c5b9066",
+    "texto": "Domina muy bien los temas y resuelve dudas en laboratorio, aunque a veces tarda en subir notas al campus.",
+    "estado_moderacion": "aprobado",
+    "etiquetas": ["dominio_tema", "laboratorio", "tiempo_entrega_notas"],
+    "fecha_registro": "2026-11-24T19:42:10Z"
+}

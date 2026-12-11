@@ -1,0 +1,26 @@
+{
+    "_id": "3c8e2a19-7d4b-4f0e-8b1a-6c5d9e2f4a11",
+    "id_periodo": "7f3c9a2e-4b1d-4e8a-9c2f-1a6b8d3e5f01",
+    "codigo_periodo": "2026-3-PAC",
+    "id_instrumento": "b91d4f20-8c3e-4a7b-9d12-55e6a7c8b901",
+    "version_instrumento": 1,
+    "referencias_matricula": {
+        "id_centro_regional": "a4d91c72-3e8b-4f1a-9c6d-2b7e4f8a1033",
+        "codigo_centro": "CU",
+        "id_facultad": "c81e5b34-9a2d-4c7e-8f1b-6d3a9e5c2044",
+        "codigo_clase": "IS-501",
+        "id_seccion": "d2f74a91-6b3c-4e8d-9a2f-1c5e7b3d8055",
+        "seccion": "1400",
+        "id_docente": "f19b6d83-2c7e-4a5b-8d9f-3e1a7c5b9066"
+    },
+    "hash_participacion": "9f86d081884c7d659a2feaa0c55ad015a3bf4f1b2b0b822cd15d6c15b0f00a08",
+    "fecha_envio": "2026-11-24T19:42:10Z",
+    "puntaje_ponderado": 4.45,
+    "puntaje_porcentual": 89.0,
+    "respuestas": [
+        { "codigo_pregunta": "P1", "codigo_dimension": "DIM-01", "valor": 5 },
+        { "codigo_pregunta": "P2", "codigo_dimension": "DIM-01", "valor": 4 },
+        { "codigo_pregunta": "P3", "codigo_dimension": "DIM-02", "valor": 4.5 }
+    ],
+    "tiene_comentario": true
+}
