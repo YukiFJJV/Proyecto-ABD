@@ -1,0 +1,64 @@
+[
+  {
+    "_id": "VD-d6a9889d-90ff-5cbb-8239-bbb94563942d",
+    "periodoId": "0124E7AA-13AA-469C-B6B9-D05FA967009E",
+    "seccionId": "d6a9889d-90ff-5cbb-8239-bbb94563942d",
+    "claseId": "1933a9ef-de29-5aff-9f6f-cd4164a7d6fd",
+    "docenteId": "2c14de01-895e-5e64-bab9-d10ead651788",
+    "matriculados": 449,
+    "respondieron": 287,
+    "dimensiones": {
+      "dominioTematico": 4.34,
+      "metodologia": 4.36,
+      "puntualidad": 3.89,
+      "trato": 4.44,
+      "evaluacion": 4.29
+    },
+    "promedioGeneral": 4.26,
+    "distribucion": {
+      "1": 0,
+      "2": 2,
+      "3": 56,
+      "4": 127,
+      "5": 102
+    },
+    "comentarios": [
+      "Falta más retroalimentación de los parciales.",
+      "Los ejemplos prácticos ayudan a entender los temas.",
+      "La carga de tareas es alta para el tiempo disponible."
+    ],
+    "cerradaEn": {
+      "$date": "2019-09-22T14:00:00.000Z"
+    }
+  },
+  {
+    "_id": "VD-0e095a6e-52c3-5f99-8ebb-1eeaeb754346",
+    "periodoId": "0124E7AA-13AA-469C-B6B9-D05FA967009E",
+    "seccionId": "0e095a6e-52c3-5f99-8ebb-1eeaeb754346",
+    "claseId": "680baf5c-36c1-5a52-98fb-aad9167bf6c4",
+    "docenteId": "b68275a3-c476-5956-a73f-a15e65db95ec",
+    "matriculados": 448,
+    "respondieron": 288,
+    "dimensiones": {
+      "dominioTematico": 3.39,
+      "metodologia": 3.32,
+      "puntualidad": 2.87,
+      "trato": 3.44,
+      "evaluacion": 3.61
+    },
+    "promedioGeneral": 3.33,
+    "distribucion": {
+      "1": 2,
+      "2": 45,
+      "3": 132,
+      "4": 89,
+      "5": 20
+    },
+    "comentarios": [
+      "Las evaluaciones corresponden a lo visto en clase."
+    ],
+    "cerradaEn": {
+      "$date": "2019-09-23T14:00:00.000Z"
+    }
+  }
+]

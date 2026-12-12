@@ -1,0 +1,109 @@
+{
+  "$jsonSchema": {
+    "bsonType": "object",
+    "required": [
+      "_id",
+      "tipo",
+      "periodoId",
+      "seccionId",
+      "estudianteId",
+      "actor",
+      "motivo",
+      "fecha"
+    ],
+    "properties": {
+      "_id": {
+        "bsonType": "string"
+      },
+      "tipo": {
+        "bsonType": "string",
+        "enum": [
+          "CORRECCION_NOTA",
+          "REGISTRO_REPOSICION",
+          "CANCELACION_EXCEPCIONAL"
+        ]
+      },
+      "periodoId": {
+        "bsonType": [
+          "int",
+          "long",
+          "string"
+        ]
+      },
+      "seccionId": {
+        "bsonType": [
+          "int",
+          "long",
+          "string"
+        ]
+      },
+      "claseId": {
+        "bsonType": [
+          "int",
+          "long",
+          "string"
+        ]
+      },
+      "estudianteId": {
+        "bsonType": [
+          "int",
+          "long",
+          "string"
+        ]
+      },
+      "evaluacionId": {
+        "bsonType": "string"
+      },
+      "actor": {
+        "bsonType": "object",
+        "required": [
+          "rol",
+          "id"
+        ],
+        "properties": {
+          "rol": {
+            "bsonType": "string",
+            "enum": [
+              "DOCENTE",
+              "COORDINADOR",
+              "DIPP"
+            ]
+          },
+          "id": {
+            "bsonType": [
+              "int",
+              "long",
+              "string"
+            ]
+          }
+        },
+        "additionalProperties": false
+      },
+      "notaAnterior": {
+        "bsonType": [
+          "int",
+          "long",
+          "double"
+        ],
+        "minimum": 0,
+        "maximum": 100
+      },
+      "notaNueva": {
+        "bsonType": [
+          "int",
+          "long",
+          "double"
+        ],
+        "minimum": 0,
+        "maximum": 100
+      },
+      "motivo": {
+        "bsonType": "string"
+      },
+      "fecha": {
+        "bsonType": "date"
+      }
+    },
+    "additionalProperties": false
+  }
+}

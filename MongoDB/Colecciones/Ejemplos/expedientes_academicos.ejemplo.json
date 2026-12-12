@@ -1,0 +1,117 @@
+[
+  {
+    "_id": "20000430001",
+    "aprobadas": [
+      {
+        "claseId": "ed0523e4-5d56-5bf0-bacf-8b04e7e67285",
+        "claseCodigo": "PA-130"
+      },
+      {
+        "claseId": "f2e72ba6-e5c4-5c53-a20d-82284786fa77",
+        "claseCodigo": "IN-170"
+      },
+      {
+        "claseId": "a5d511a9-02c1-5d0c-ba7d-e93a8c341ca8",
+        "claseCodigo": "ME-170"
+      },
+      {
+        "claseId": "06077747-ccb2-590b-9f0c-47017bfd6147",
+        "claseCodigo": "MM-220"
+      }
+    ],
+    "periodos": [
+      {
+        "periodoId": "34FF8958-1CAF-4D7D-AB3D-1439306CD062",
+        "matriculas": 1,
+        "iap": 70
+      },
+      {
+        "periodoId": "43968D5C-77AF-4A93-8978-56E1F1328817",
+        "matriculas": 2,
+        "iap": 67
+      },
+      {
+        "periodoId": "1D3F53C7-6D3B-4C11-BE6D-6BD60CB324E4",
+        "matriculas": 1,
+        "iap": 65
+      },
+      {
+        "periodoId": "DED8BA1B-6E34-42FE-8D86-72246E205B23",
+        "matriculas": 1,
+        "iap": 66
+      },
+      {
+        "periodoId": "B518CB08-5A87-49FB-8F83-EF80AA03910D",
+        "matriculas": 1,
+        "iap": 71
+      }
+    ],
+    "iag": 67.67,
+    "estadoAcademico": "REGULAR",
+    "actualizadoEn": {
+      "$date": "2027-06-05T14:00:00.000Z"
+    }
+  },
+  {
+    "_id": "20000430002",
+    "aprobadas": [
+      {
+        "claseId": "51b78cdf-2182-5704-8a2a-32f048c3bef2",
+        "claseCodigo": "BI-141"
+      },
+      {
+        "claseId": "470fc0c4-2b45-518b-b678-dc3ae4f696d2",
+        "claseCodigo": "CF-171"
+      },
+      {
+        "claseId": "b33e5552-7a88-51fd-81e1-b7745fe0f2c1",
+        "claseCodigo": "IN-151"
+      },
+      {
+        "claseId": "7c439eda-b4c2-55da-a994-94b5a096b46b",
+        "claseCodigo": "ME-120"
+      },
+      {
+        "claseId": "ce7b7208-f02d-5fc1-9ffb-3e02f8bf91b6",
+        "claseCodigo": "FS-150"
+      }
+    ],
+    "periodos": [
+      {
+        "periodoId": "622E4570-A817-43EF-8629-F91FDCE3ED9A",
+        "matriculas": 1,
+        "iap": 73
+      },
+      {
+        "periodoId": "43968D5C-77AF-4A93-8978-56E1F1328817",
+        "matriculas": 1,
+        "iap": 81
+      },
+      {
+        "periodoId": "76CB3494-E29A-4B48-879A-1E8D91407B5F",
+        "matriculas": 1,
+        "iap": 77
+      },
+      {
+        "periodoId": "CF768A27-1BA1-4ABA-8F02-3EF125ED1E4D",
+        "matriculas": 1,
+        "iap": 51
+      },
+      {
+        "periodoId": "1D3F53C7-6D3B-4C11-BE6D-6BD60CB324E4",
+        "matriculas": 1,
+        "iap": 65
+      },
+      {
+        "periodoId": "A9758D99-62ED-45D3-AEF3-13CFBA9CE4A6",
+        "matriculas": 1,
+        "iap": 69
+      }
+    ],
+    "iag": 69.33,
+    "estadoAcademico": "REGULAR",
+    "actualizadoEn": {
+      "$date": "2023-10-05T14:00:00.000Z"
+    }
+  }
+]

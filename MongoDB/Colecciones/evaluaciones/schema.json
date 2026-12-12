@@ -1,0 +1,150 @@
+{
+  "$jsonSchema": {
+    "bsonType": "object",
+    "required": [
+      "_id",
+      "periodoId",
+      "seccionId",
+      "claseId",
+      "claseCodigo",
+      "estudianteId",
+      "docenteId",
+      "parciales",
+      "notaFinal",
+      "resultado",
+      "creadoEn"
+    ],
+    "properties": {
+      "_id": {
+        "bsonType": "string"
+      },
+      "periodoId": {
+        "bsonType": [
+          "int",
+          "long",
+          "string"
+        ]
+      },
+      "seccionId": {
+        "bsonType": [
+          "int",
+          "long",
+          "string"
+        ]
+      },
+      "claseId": {
+        "bsonType": [
+          "int",
+          "long",
+          "string"
+        ]
+      },
+      "claseCodigo": {
+        "bsonType": "string"
+      },
+      "estudianteId": {
+        "bsonType": [
+          "int",
+          "long",
+          "string"
+        ]
+      },
+      "docenteId": {
+        "bsonType": [
+          "int",
+          "long",
+          "string"
+        ]
+      },
+      "parciales": {
+        "bsonType": "array",
+        "minItems": 3,
+        "maxItems": 3,
+        "items": {
+          "bsonType": "object",
+          "required": [
+            "numero",
+            "nota",
+            "peso",
+            "fecha"
+          ],
+          "properties": {
+            "numero": {
+              "bsonType": [
+                "int",
+                "long",
+                "double"
+              ],
+              "minimum": 1,
+              "maximum": 3
+            },
+            "nota": {
+              "bsonType": [
+                "int",
+                "long",
+                "double"
+              ],
+              "minimum": 0,
+              "maximum": 100
+            },
+            "peso": {
+              "bsonType": [
+                "int",
+                "long",
+                "double"
+              ],
+              "minimum": 1,
+              "maximum": 100
+            },
+            "fecha": {
+              "bsonType": "date"
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "examenReposicion": {
+        "bsonType": "object",
+        "required": [
+          "nota",
+          "fecha"
+        ],
+        "properties": {
+          "nota": {
+            "bsonType": [
+              "int",
+              "long",
+              "double"
+            ],
+            "minimum": 0,
+            "maximum": 100
+          },
+          "fecha": {
+            "bsonType": "date"
+          }
+        },
+        "additionalProperties": false
+      },
+      "notaFinal": {
+        "bsonType": [
+          "int",
+          "long",
+          "double"
+        ],
+        "minimum": 0,
+        "maximum": 100
+      },
+      "resultado": {
+        "bsonType": "string",
+        "enum": [
+          "APROBADO",
+          "REPROBADO"
+        ]
+      },
+      "creadoEn": {
+        "bsonType": "date"
+      }
+    },
+    "additionalProperties": false
+  }
+}

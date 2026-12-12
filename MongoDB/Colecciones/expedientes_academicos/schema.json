@@ -1,0 +1,99 @@
+{
+  "$jsonSchema": {
+    "bsonType": "object",
+    "required": [
+      "_id",
+      "aprobadas",
+      "periodos",
+      "iag",
+      "estadoAcademico",
+      "actualizadoEn"
+    ],
+    "properties": {
+      "_id": {
+        "bsonType": [
+          "int",
+          "long",
+          "string"
+        ]
+      },
+      "aprobadas": {
+        "bsonType": "array",
+        "items": {
+          "bsonType": "object",
+          "required": [
+            "claseId",
+            "claseCodigo"
+          ],
+          "properties": {
+            "claseId": {
+              "bsonType": [
+                "int",
+                "long",
+                "string"
+              ]
+            },
+            "claseCodigo": {
+              "bsonType": "string"
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "periodos": {
+        "bsonType": "array",
+        "items": {
+          "bsonType": "object",
+          "required": [
+            "periodoId",
+            "matriculas",
+            "iap"
+          ],
+          "properties": {
+            "periodoId": {
+              "bsonType": [
+                "int",
+                "long",
+                "string"
+              ]
+            },
+            "matriculas": {
+              "bsonType": [
+                "int",
+                "long",
+                "double"
+              ],
+              "minimum": 1
+            },
+            "iap": {
+              "bsonType": "number",
+              "minimum": 0,
+              "maximum": 100
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "iag": {
+        "bsonType": [
+          "number",
+          "null"
+        ],
+        "minimum": 0,
+        "maximum": 100
+      },
+      "estadoAcademico": {
+        "bsonType": "string",
+        "enum": [
+          "REGULAR",
+          "EN_RIESGO",
+          "SIN_ACTIVIDAD"
+        ]
+      },
+      "actualizadoEn": {
+        "bsonType": "date"
+      }
+    },
+    "additionalProperties": false
+  }
+}

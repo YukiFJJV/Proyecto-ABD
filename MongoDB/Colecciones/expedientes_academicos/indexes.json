@@ -1,0 +1,18 @@
+[
+  {
+    "key": {
+      "estadoAcademico": 1
+    },
+    "options": {
+      "name": "ix_estado"
+    }
+  },
+  {
+    "key": {
+      "iag": -1
+    },
+    "options": {
+      "name": "ix_iag"
+    }
+  }
+]
