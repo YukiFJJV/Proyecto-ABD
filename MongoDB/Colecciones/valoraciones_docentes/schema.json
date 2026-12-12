@@ -1,0 +1,174 @@
+{
+  "$jsonSchema": {
+    "bsonType": "object",
+    "required": [
+      "_id",
+      "periodoId",
+      "seccionId",
+      "claseId",
+      "docenteId",
+      "matriculados",
+      "respondieron",
+      "dimensiones",
+      "promedioGeneral",
+      "distribucion",
+      "cerradaEn"
+    ],
+    "properties": {
+      "_id": {
+        "bsonType": "string"
+      },
+      "periodoId": {
+        "bsonType": [
+          "int",
+          "long",
+          "string"
+        ]
+      },
+      "seccionId": {
+        "bsonType": [
+          "int",
+          "long",
+          "string"
+        ]
+      },
+      "claseId": {
+        "bsonType": [
+          "int",
+          "long",
+          "string"
+        ]
+      },
+      "docenteId": {
+        "bsonType": [
+          "int",
+          "long",
+          "string"
+        ]
+      },
+      "matriculados": {
+        "bsonType": [
+          "int",
+          "long",
+          "double"
+        ],
+        "minimum": 1
+      },
+      "respondieron": {
+        "bsonType": [
+          "int",
+          "long",
+          "double"
+        ],
+        "minimum": 1
+      },
+      "dimensiones": {
+        "bsonType": "object",
+        "required": [
+          "dominioTematico",
+          "metodologia",
+          "puntualidad",
+          "trato",
+          "evaluacion"
+        ],
+        "properties": {
+          "dominioTematico": {
+            "bsonType": "number",
+            "minimum": 1,
+            "maximum": 5
+          },
+          "metodologia": {
+            "bsonType": "number",
+            "minimum": 1,
+            "maximum": 5
+          },
+          "puntualidad": {
+            "bsonType": "number",
+            "minimum": 1,
+            "maximum": 5
+          },
+          "trato": {
+            "bsonType": "number",
+            "minimum": 1,
+            "maximum": 5
+          },
+          "evaluacion": {
+            "bsonType": "number",
+            "minimum": 1,
+            "maximum": 5
+          }
+        },
+        "additionalProperties": false
+      },
+      "promedioGeneral": {
+        "bsonType": "number",
+        "minimum": 1,
+        "maximum": 5
+      },
+      "distribucion": {
+        "bsonType": "object",
+        "required": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "properties": {
+          "1": {
+            "bsonType": [
+              "int",
+              "long",
+              "double"
+            ],
+            "minimum": 0
+          },
+          "2": {
+            "bsonType": [
+              "int",
+              "long",
+              "double"
+            ],
+            "minimum": 0
+          },
+          "3": {
+            "bsonType": [
+              "int",
+              "long",
+              "double"
+            ],
+            "minimum": 0
+          },
+          "4": {
+            "bsonType": [
+              "int",
+              "long",
+              "double"
+            ],
+            "minimum": 0
+          },
+          "5": {
+            "bsonType": [
+              "int",
+              "long",
+              "double"
+            ],
+            "minimum": 0
+          }
+        },
+        "additionalProperties": false
+      },
+      "comentarios": {
+        "bsonType": "array",
+        "maxItems": 3,
+        "items": {
+          "bsonType": "string"
+        }
+      },
+      "cerradaEn": {
+        "bsonType": "date"
+      }
+    },
+    "additionalProperties": false
+  }
+}

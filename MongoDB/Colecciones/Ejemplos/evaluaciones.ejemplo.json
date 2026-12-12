@@ -1,0 +1,88 @@
+[
+  {
+    "_id": "EV-0124E7AA-13AA-469C-B6B9-D05FA967009E-000001",
+    "periodoId": "0124E7AA-13AA-469C-B6B9-D05FA967009E",
+    "seccionId": "1e7f5caf-d4da-5037-b137-be9485a55e75",
+    "claseId": "b735ca8d-6309-5083-bf3b-b9d166d85e04",
+    "claseCodigo": "PA-170",
+    "estudianteId": "20000430003",
+    "docenteId": "1054fae5-f644-53e5-bf69-0baf974bd431",
+    "parciales": [
+      {
+        "numero": 1,
+        "nota": 59,
+        "peso": 30,
+        "fecha": {
+          "$date": "2019-07-08T14:00:00.000Z"
+        }
+      },
+      {
+        "numero": 2,
+        "nota": 62,
+        "peso": 30,
+        "fecha": {
+          "$date": "2019-08-12T14:00:00.000Z"
+        }
+      },
+      {
+        "numero": 3,
+        "nota": 51,
+        "peso": 40,
+        "fecha": {
+          "$date": "2019-09-13T14:00:00.000Z"
+        }
+      }
+    ],
+    "notaFinal": 57,
+    "resultado": "REPROBADO",
+    "creadoEn": {
+      "$date": "2019-10-01T14:00:00.000Z"
+    }
+  },
+  {
+    "_id": "EV-0124E7AA-13AA-469C-B6B9-D05FA967009E-000025",
+    "periodoId": "0124E7AA-13AA-469C-B6B9-D05FA967009E",
+    "seccionId": "930f5f7f-9544-547a-95a5-77477995b4a5",
+    "claseId": "40198a6a-a171-528b-8dc3-a0692eda1cca",
+    "claseCodigo": "LE-110",
+    "estudianteId": "20000430101",
+    "docenteId": "20f355ea-d949-5244-acb3-d4e75079f2f2",
+    "parciales": [
+      {
+        "numero": 1,
+        "nota": 65,
+        "peso": 30,
+        "fecha": {
+          "$date": "2019-07-08T14:00:00.000Z"
+        }
+      },
+      {
+        "numero": 2,
+        "nota": 56,
+        "peso": 30,
+        "fecha": {
+          "$date": "2019-08-12T14:00:00.000Z"
+        }
+      },
+      {
+        "numero": 3,
+        "nota": 63,
+        "peso": 40,
+        "fecha": {
+          "$date": "2019-09-16T14:00:00.000Z"
+        }
+      }
+    ],
+    "examenReposicion": {
+      "nota": 56,
+      "fecha": {
+        "$date": "2019-10-09T14:00:00.000Z"
+      }
+    },
+    "notaFinal": 62,
+    "resultado": "REPROBADO",
+    "creadoEn": {
+      "$date": "2019-10-03T14:00:00.000Z"
+    }
+  }
+]

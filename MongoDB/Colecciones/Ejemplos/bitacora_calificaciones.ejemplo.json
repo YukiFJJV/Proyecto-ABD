@@ -1,0 +1,40 @@
+[
+  {
+    "_id": "BT-0124E7AA-13AA-469C-B6B9-D05FA967009E-000001",
+    "tipo": "REGISTRO_REPOSICION",
+    "periodoId": "0124E7AA-13AA-469C-B6B9-D05FA967009E",
+    "seccionId": "930f5f7f-9544-547a-95a5-77477995b4a5",
+    "claseId": "40198a6a-a171-528b-8dc3-a0692eda1cca",
+    "estudianteId": "20000430101",
+    "evaluacionId": "EV-0124E7AA-13AA-469C-B6B9-D05FA967009E-000025",
+    "actor": {
+      "rol": "DOCENTE",
+      "id": "20f355ea-d949-5244-acb3-d4e75079f2f2"
+    },
+    "notaAnterior": 62,
+    "notaNueva": 62,
+    "motivo": "Registro de examen de reposición",
+    "fecha": {
+      "$date": "2019-10-11T14:00:00.000Z"
+    }
+  },
+  {
+    "_id": "BT-0124E7AA-13AA-469C-B6B9-D05FA967009E-000005",
+    "tipo": "CORRECCION_NOTA",
+    "periodoId": "0124E7AA-13AA-469C-B6B9-D05FA967009E",
+    "seccionId": "d6a9889d-90ff-5cbb-8239-bbb94563942d",
+    "claseId": "1933a9ef-de29-5aff-9f6f-cd4164a7d6fd",
+    "estudianteId": "20020430100",
+    "evaluacionId": "EV-0124E7AA-13AA-469C-B6B9-D05FA967009E-000087",
+    "actor": {
+      "rol": "DOCENTE",
+      "id": "2c14de01-895e-5e64-bab9-d10ead651788"
+    },
+    "notaAnterior": 57,
+    "notaNueva": 64,
+    "motivo": "Revisión de examen solicitada por el estudiante",
+    "fecha": {
+      "$date": "2019-10-10T14:00:00.000Z"
+    }
+  }
+]

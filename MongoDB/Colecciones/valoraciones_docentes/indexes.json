@@ -1,0 +1,20 @@
+[
+  {
+    "key": {
+      "seccionId": 1
+    },
+    "options": {
+      "unique": true,
+      "name": "uq_seccion"
+    }
+  },
+  {
+    "key": {
+      "docenteId": 1,
+      "periodoId": 1
+    },
+    "options": {
+      "name": "ix_docente_periodo"
+    }
+  }
+]

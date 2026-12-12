@@ -1,0 +1,33 @@
+[
+  {
+    "key": {
+      "estudianteId": 1,
+      "fecha": -1
+    },
+    "options": {
+      "name": "ix_estudiante_fecha"
+    }
+  },
+  {
+    "key": {
+      "periodoId": 1,
+      "tipo": 1
+    },
+    "options": {
+      "name": "ix_periodo_tipo"
+    }
+  },
+  {
+    "key": {
+      "evaluacionId": 1
+    },
+    "options": {
+      "name": "ix_evaluacion",
+      "partialFilterExpression": {
+        "evaluacionId": {
+          "$exists": true
+        }
+      }
+    }
+  }
+]
