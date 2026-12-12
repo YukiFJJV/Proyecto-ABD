@@ -3,11 +3,14 @@ services:
     image: citusdata/citus:latest
     container_name: citus_coordinator
     ports:
-      - "5432:5432"
+      - "5433:5432"
     environment:
       POSTGRES_USER: postgres
       POSTGRES_PASSWORD: password123
-      POSTGRES_DB: postgres
+      POSTGRES_DB: registro_matricula
+      POSTGRES_HOST_AUTH_METHOD: trust
+    volumes:
+      - coordinator_data:/var/lib/postgresql
     healthcheck:
       test: ["CMD-SHELL", "pg_isready -U postgres"]
       interval: 5s
@@ -23,7 +26,10 @@ services:
     environment:
       POSTGRES_USER: postgres
       POSTGRES_PASSWORD: password123
-      POSTGRES_DB: postgres
+      POSTGRES_DB: registro_matricula
+      POSTGRES_HOST_AUTH_METHOD: trust
+    volumes:
+      - worker1_data:/var/lib/postgresql
     healthcheck:
       test: ["CMD-SHELL", "pg_isready -U postgres"]
       interval: 5s
@@ -39,9 +45,17 @@ services:
     environment:
       POSTGRES_USER: postgres
       POSTGRES_PASSWORD: password123
-      POSTGRES_DB: postgres
+      POSTGRES_DB: registro_matricula
+      POSTGRES_HOST_AUTH_METHOD: trust
+    volumes:
+      - worker2_data:/var/lib/postgresql
     healthcheck:
       test: ["CMD-SHELL", "pg_isready -U postgres"]
       interval: 5s
       timeout: 5s
       retries: 10
+
+volumes:
+  coordinator_data:
+  worker1_data:
+  worker2_data:
