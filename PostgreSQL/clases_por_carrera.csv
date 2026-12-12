@@ -1,0 +1,402 @@
+carrera|codigo|nombre|uv|prerrequisitos_raw
+Estudios Generales|EG-011|Español General|3|N/A
+Estudios Generales|EG-021|Antropología General|4|N/A
+Estudios Generales|EG-031|Filosofía General|4|N/A
+Estudios Generales|EG-041|Realidad Nacional|5|N/A
+Estudios Generales|EG-051|Metodología de la Investigación|3|N/A
+Estudios Generales|EG-061|Informática Básica|3|N/A
+Estudios Generales|EG-071|Introducción a la Sociología|4|N/A
+Estudios Generales|EG-081|Ética Profesional|4|N/A
+Matemática|MM-110|Matemática General I|4|N/A
+Matemática|MM-111|Matemática General II|4|MM-110
+Matemática|MM-112|Matemática General III|4|MM-111
+Matemática|MM-120|Álgebra I|4|MM-110
+Matemática|MM-121|Álgebra II|3|MM-120, MM-110
+Matemática|MM-122|Álgebra III|4|MM-121
+Matemática|MM-130|Cálculo|5|MM-120, MM-110
+Matemática|MM-140|Geometría Analítica I|5|MM-130, MM-110
+Matemática|MM-141|Geometría Analítica II|4|MM-140, MM-130
+Matemática|MM-150|Álgebra Lineal I|3|MM-140, MM-130, MM-110
+Matemática|MM-151|Álgebra Lineal II|4|MM-150, MM-140
+Matemática|MM-160|Estadística I|5|MM-150, MM-110
+Matemática|MM-161|Estadística II|5|MM-160
+Matemática|MM-162|Estadística III|5|MM-161
+Matemática|MM-170|Probabilidad I|3|MM-150, MM-110
+Matemática|MM-171|Probabilidad II|4|MM-170
+Matemática|MM-180|Ecuaciones Diferenciales I|4|MM-170, MM-130, MM-150, MM-110
+Matemática|MM-181|Ecuaciones Diferenciales II|4|MM-180, MM-170
+Matemática|MM-190|Matemática Discreta I|4|MM-180
+Matemática|MM-191|Matemática Discreta II|4|MM-190, MM-180
+Matemática|MM-192|Matemática Discreta III|3|MM-191
+Matemática|MM-200|Análisis Numérico I|4|MM-190, MM-120, MM-110
+Matemática|MM-201|Análisis Numérico II|4|MM-200
+Matemática|MM-210|Investigación de Operaciones I|4|MM-200, MM-180, MM-130, MM-110
+Matemática|MM-211|Investigación de Operaciones II|4|MM-210
+Matemática|MM-220|Topología|4|MM-210, MM-160
+Física|FS-110|Física General I|4|MM-110
+Física|FS-111|Física General II|4|FS-110
+Física|FS-112|Física General III|5|FS-111
+Física|FS-120|Mecánica I|4|FS-110, MM-110
+Física|FS-121|Mecánica II|5|FS-120, FS-110
+Física|FS-130|Electromagnetismo I|4|FS-110
+Física|FS-131|Electromagnetismo II|3|FS-130, FS-120
+Física|FS-140|Termodinámica I|3|FS-130, MM-110
+Física|FS-141|Termodinámica II|3|FS-140, FS-130
+Física|FS-150|Óptica I|5|FS-140, FS-120, FS-110
+Física|FS-151|Óptica II|3|FS-150
+Física|FS-160|Física Moderna I|4|FS-150, FS-130, MM-110
+Física|FS-161|Física Moderna II|4|FS-160
+Física|FS-170|Física Experimental I|5|FS-160, FS-120, MM-110
+Física|FS-171|Física Experimental II|4|FS-170
+Física|FS-180|Astronomía I|4|FS-170
+Física|FS-181|Astronomía II|5|FS-180
+Física|FS-190|Mecánica Cuántica I|4|FS-180, FS-160, FS-140, MM-110
+Física|FS-191|Mecánica Cuántica II|4|FS-190
+Física|FS-192|Mecánica Cuántica III|4|FS-191
+Física|FS-200|Física Computacional I|4|FS-190, FS-150, MM-110
+Física|FS-201|Física Computacional II|4|FS-200, FS-190
+Biología|BI-110|Biología General I|5|MM-110
+Biología|BI-111|Biología General II|4|BI-110
+Biología|BI-120|Zoología I|4|BI-110, MM-110
+Biología|BI-121|Zoología II|3|BI-120
+Biología|BI-130|Botánica I|4|BI-120
+Biología|BI-131|Botánica II|4|BI-130
+Biología|BI-140|Genética I|4|BI-130, BI-120, BI-110, MM-110
+Biología|BI-141|Genética II|5|BI-140, BI-130
+Biología|BI-150|Ecología I|4|BI-140, BI-110, MM-110
+Biología|BI-151|Ecología II|4|BI-150
+Biología|BI-160|Microbiología I|5|BI-150
+Biología|BI-161|Microbiología II|4|BI-160, BI-150
+Biología|BI-162|Microbiología III|5|BI-161
+Biología|BI-170|Bioquímica I|4|BI-160, MM-110
+Biología|BI-171|Bioquímica II|5|BI-170
+Biología|BI-172|Bioquímica III|3|BI-171
+Biología|BI-180|Biología Celular I|4|BI-170, BI-150, BI-120
+Biología|BI-181|Biología Celular II|4|BI-180
+Biología|BI-190|Evolución I|5|BI-180, BI-110, MM-110
+Biología|BI-191|Evolución II|5|BI-190
+Biología|BI-200|Fisiología Vegetal I|4|BI-190
+Biología|BI-201|Fisiología Vegetal II|3|BI-200, BI-190
+Biología|BI-202|Fisiología Vegetal III|4|BI-201
+Ingeniería en Sistemas|II-110|Programación I|3|MM-110
+Ingeniería en Sistemas|II-111|Programación II|4|II-110
+Ingeniería en Sistemas|II-120|Estructuras de Datos I|4|II-110, MM-110
+Ingeniería en Sistemas|II-121|Estructuras de Datos II|3|II-120
+Ingeniería en Sistemas|II-130|Bases de Datos|4|II-120, II-110, MM-110
+Ingeniería en Sistemas|II-140|Redes de Computadoras I|3|II-130, MM-110
+Ingeniería en Sistemas|II-141|Redes de Computadoras II|4|II-140
+Ingeniería en Sistemas|II-142|Redes de Computadoras III|3|II-141
+Ingeniería en Sistemas|II-150|Sistemas Operativos I|4|II-140, II-110, MM-110
+Ingeniería en Sistemas|II-151|Sistemas Operativos II|5|II-150
+Ingeniería en Sistemas|II-160|Ingeniería de Software I|4|II-150, II-120
+Ingeniería en Sistemas|II-161|Ingeniería de Software II|3|II-160, II-150
+Ingeniería en Sistemas|II-170|Arquitectura de Computadoras I|4|II-160, MM-110
+Ingeniería en Sistemas|II-171|Arquitectura de Computadoras II|4|II-170, II-160
+Ingeniería en Sistemas|II-180|Inteligencia Artificial I|4|II-170, II-160
+Ingeniería en Sistemas|II-181|Inteligencia Artificial II|4|II-180
+Ingeniería en Sistemas|II-182|Inteligencia Artificial III|3|II-181, II-170
+Ingeniería en Sistemas|II-190|Seguridad Informática I|4|II-160
+Ingeniería en Sistemas|II-191|Seguridad Informática II|5|II-190, II-180
+Ingeniería en Sistemas|II-200|Gestión de Proyectos I|4|II-190, MM-110
+Ingeniería en Sistemas|II-201|Gestión de Proyectos II|3|II-200
+Ingeniería en Sistemas|II-202|Gestión de Proyectos III|4|II-201, II-190
+Ingeniería en Sistemas|II-210|Compiladores I|4|II-190, MM-110
+Ingeniería en Sistemas|II-211|Compiladores II|5|II-210, II-200
+Ingeniería en Sistemas|II-212|Compiladores III|4|II-211
+Ingeniería en Sistemas|II-220|Computación Gráfica I|5|II-210, II-170, MM-110
+Ingeniería en Sistemas|II-221|Computación Gráfica II|4|II-220, II-210
+Ingeniería Eléctrica|IE-110|Circuitos Eléctricos|3|MM-110
+Ingeniería Eléctrica|IE-120|Electrónica Analógica|5|IE-110, MM-110
+Ingeniería Eléctrica|IE-130|Electrónica Digital|4|IE-120, IE-110, MM-110
+Ingeniería Eléctrica|IE-140|Máquinas Eléctricas I|4|IE-130
+Ingeniería Eléctrica|IE-141|Máquinas Eléctricas II|3|IE-140
+Ingeniería Eléctrica|IE-150|Sistemas de Potencia I|4|IE-140, IE-110, MM-110
+Ingeniería Eléctrica|IE-151|Sistemas de Potencia II|4|IE-150
+Ingeniería Eléctrica|IE-160|Control Automático I|3|IE-150, MM-110
+Ingeniería Eléctrica|IE-161|Control Automático II|5|IE-160
+Ingeniería Eléctrica|IE-170|Instrumentación I|5|IE-160, IE-140, MM-110
+Ingeniería Eléctrica|IE-171|Instrumentación II|3|IE-170
+Ingeniería Eléctrica|IE-180|Telecomunicaciones I|4|IE-170
+Ingeniería Eléctrica|IE-181|Telecomunicaciones II|4|IE-180, IE-170
+Ingeniería Eléctrica|IE-190|Microcontroladores I|4|IE-160
+Ingeniería Eléctrica|IE-191|Microcontroladores II|3|IE-190, IE-180
+Ingeniería Eléctrica|IE-200|Energías Renovables I|3|IE-190, IE-150, MM-110
+Ingeniería Eléctrica|IE-201|Energías Renovables II|5|IE-200
+Ingeniería Mecánica|IM-110|Estática|4|MM-110
+Ingeniería Mecánica|IM-120|Dinámica I|4|IM-110, MM-110
+Ingeniería Mecánica|IM-121|Dinámica II|4|IM-120
+Ingeniería Mecánica|IM-122|Dinámica III|3|IM-121, IM-110
+Ingeniería Mecánica|IM-130|Resistencia de Materiales I|5|IM-120, IM-110, MM-110
+Ingeniería Mecánica|IM-131|Resistencia de Materiales II|3|IM-130, IM-120
+Ingeniería Mecánica|IM-140|Termodinámica Aplicada I|4|IM-130, MM-110
+Ingeniería Mecánica|IM-141|Termodinámica Aplicada II|4|IM-140
+Ingeniería Mecánica|IM-150|Mecánica de Fluidos I|3|IM-140, IM-130, MM-110
+Ingeniería Mecánica|IM-151|Mecánica de Fluidos II|5|IM-150
+Ingeniería Mecánica|IM-152|Mecánica de Fluidos III|4|IM-151, IM-140
+Ingeniería Mecánica|IM-160|Diseño de Máquinas I|4|IM-150
+Ingeniería Mecánica|IM-161|Diseño de Máquinas II|3|IM-160, IM-150
+Ingeniería Mecánica|IM-170|Transferencia de Calor I|4|IM-160, IM-130, MM-110
+Ingeniería Mecánica|IM-171|Transferencia de Calor II|4|IM-170, IM-160
+Ingeniería Mecánica|IM-180|Procesos de Manufactura I|4|IM-170
+Ingeniería Mecánica|IM-181|Procesos de Manufactura II|4|IM-180, IM-170
+Ingeniería Mecánica|IM-190|Vibraciones I|4|IM-180, IM-130
+Ingeniería Mecánica|IM-191|Vibraciones II|4|IM-190, IM-180
+Ingeniería Mecánica|IM-200|Sistemas Hidráulicos|4|IM-190, IM-150
+Ingeniería Química|IQ-110|Balance de Materia y Energía I|5|MM-110
+Ingeniería Química|IQ-111|Balance de Materia y Energía II|5|IQ-110
+Ingeniería Química|IQ-112|Balance de Materia y Energía III|3|IQ-111
+Ingeniería Química|IQ-120|Termodinámica Química I|5|IQ-110, MM-110
+Ingeniería Química|IQ-121|Termodinámica Química II|4|IQ-120
+Ingeniería Química|IQ-122|Termodinámica Química III|4|IQ-121
+Ingeniería Química|IQ-130|Fenómenos de Transporte I|5|IQ-120, IQ-110
+Ingeniería Química|IQ-131|Fenómenos de Transporte II|4|IQ-130, IQ-120
+Ingeniería Química|IQ-132|Fenómenos de Transporte III|5|IQ-131
+Ingeniería Química|IQ-140|Operaciones Unitarias I|3|IQ-130, IQ-120, MM-110
+Ingeniería Química|IQ-141|Operaciones Unitarias II|4|IQ-140
+Ingeniería Química|IQ-150|Cinética Química I|4|IQ-140, IQ-110
+Ingeniería Química|IQ-151|Cinética Química II|3|IQ-150, IQ-140
+Ingeniería Química|IQ-160|Diseño de Reactores I|4|IQ-150, IQ-140
+Ingeniería Química|IQ-161|Diseño de Reactores II|4|IQ-160
+Ingeniería Química|IQ-170|Control de Procesos I|4|IQ-160, MM-110
+Ingeniería Química|IQ-171|Control de Procesos II|4|IQ-170
+Ingeniería Química|IQ-180|Ingeniería Ambiental I|3|IQ-170, IQ-160, MM-110
+Ingeniería Química|IQ-181|Ingeniería Ambiental II|4|IQ-180
+Ingeniería Química|IQ-190|Procesos Industriales I|3|IQ-160
+Ingeniería Química|IQ-191|Procesos Industriales II|4|IQ-190, IQ-180
+Ingeniería Química|IQ-192|Procesos Industriales III|4|IQ-191
+Medicina|ME-110|Anatomía I|3|EG-011
+Medicina|ME-111|Anatomía II|4|ME-110
+Medicina|ME-120|Histología I|4|ME-110, EG-011
+Medicina|ME-121|Histología II|5|ME-120
+Medicina|ME-130|Embriología I|4|ME-120, ME-110
+Medicina|ME-131|Embriología II|4|ME-130
+Medicina|ME-140|Fisiología|4|ME-130
+Medicina|ME-150|Bioquímica Médica I|4|ME-140, ME-110, ME-120
+Medicina|ME-151|Bioquímica Médica II|4|ME-150
+Medicina|ME-152|Bioquímica Médica III|3|ME-151
+Medicina|ME-160|Microbiología Médica|3|ME-150, ME-110
+Medicina|ME-170|Parasitología|4|ME-160, ME-140
+Medicina|ME-180|Patología I|5|EG-011
+Medicina|ME-181|Patología II|4|ME-180
+Medicina|ME-190|Farmacología I|4|ME-180, ME-130, EG-011
+Medicina|ME-191|Farmacología II|4|ME-190, ME-180
+Medicina|ME-192|Farmacología III|4|ME-191
+Medicina|ME-200|Semiología I|4|ME-190, ME-180, EG-011
+Medicina|ME-201|Semiología II|3|ME-200, ME-190
+Medicina|ME-202|Semiología III|4|ME-201, ME-190
+Medicina|ME-210|Medicina Interna I|5|ME-200
+Medicina|ME-211|Medicina Interna II|4|ME-210
+Medicina|ME-212|Medicina Interna III|5|ME-211
+Medicina|ME-220|Pediatría I|5|ME-210, ME-110, EG-011
+Medicina|ME-221|Pediatría II|4|ME-220
+Medicina|ME-230|Cirugía I|4|ME-220, ME-180, EG-011
+Medicina|ME-231|Cirugía II|4|ME-230, ME-220
+Medicina|ME-232|Cirugía III|4|ME-231, ME-220
+Medicina|ME-240|Ginecología y Obstetricia|4|ME-230, ME-190, EG-011
+Medicina|ME-250|Salud Pública I|5|ME-240, ME-130
+Medicina|ME-251|Salud Pública II|4|ME-250, ME-240
+Enfermería|EN-110|Fundamentos de Enfermería|4|EG-011
+Enfermería|EN-120|Enfermería Médico-Quirúrgica I|5|EN-110, EG-011
+Enfermería|EN-121|Enfermería Médico-Quirúrgica II|4|EN-120
+Enfermería|EN-130|Enfermería Pediátrica I|4|EN-120, EN-110
+Enfermería|EN-131|Enfermería Pediátrica II|4|EN-130
+Enfermería|EN-140|Enfermería Materno Infantil|4|EN-130, EN-120, EN-110, EG-011
+Enfermería|EN-150|Salud Comunitaria|3|EN-140, EG-011
+Enfermería|EN-160|Farmacología en Enfermería I|4|EN-150
+Enfermería|EN-161|Farmacología en Enfermería II|4|EN-160
+Enfermería|EN-170|Administración en Enfermería|4|EN-160, EN-150, EG-011
+Enfermería|EN-180|Enfermería en Salud Mental I|4|EN-170, EN-120
+Enfermería|EN-181|Enfermería en Salud Mental II|3|EN-180, EN-170
+Enfermería|EN-190|Ética en Enfermería I|3|EN-180
+Enfermería|EN-191|Ética en Enfermería II|3|EN-190, EN-180
+Derecho|DE-110|Introducción al Derecho I|4|EG-011
+Derecho|DE-111|Introducción al Derecho II|5|DE-110
+Derecho|DE-120|Derecho Civil I|4|DE-110, EG-011
+Derecho|DE-121|Derecho Civil II|4|DE-120
+Derecho|DE-130|Derecho Penal|3|DE-120, DE-110
+Derecho|DE-140|Derecho Constitucional I|4|DE-130, DE-120, EG-011
+Derecho|DE-141|Derecho Constitucional II|4|DE-140
+Derecho|DE-150|Derecho Mercantil I|5|DE-140, DE-120, EG-011
+Derecho|DE-151|Derecho Mercantil II|4|DE-150, DE-140
+Derecho|DE-160|Derecho Laboral I|4|DE-150, DE-130, EG-011
+Derecho|DE-161|Derecho Laboral II|4|DE-160, DE-150
+Derecho|DE-162|Derecho Laboral III|5|DE-161
+Derecho|DE-170|Derecho Procesal I|4|DE-160, DE-130, DE-120, EG-011
+Derecho|DE-171|Derecho Procesal II|4|DE-170, DE-160
+Derecho|DE-180|Derecho Administrativo I|4|DE-170, DE-150, EG-011
+Derecho|DE-181|Derecho Administrativo II|4|DE-180
+Derecho|DE-182|Derecho Administrativo III|3|DE-181
+Derecho|DE-190|Derecho Internacional I|4|DE-180, DE-110, EG-011
+Derecho|DE-191|Derecho Internacional II|5|DE-190
+Derecho|DE-192|Derecho Internacional III|4|DE-191, DE-180
+Derecho|DE-200|Derecho Tributario I|5|DE-190
+Derecho|DE-201|Derecho Tributario II|5|DE-200
+Derecho|DE-202|Derecho Tributario III|4|DE-201, DE-190
+Derecho|DE-210|Derecho de Familia I|5|DE-200
+Derecho|DE-211|Derecho de Familia II|3|DE-210
+Derecho|DE-212|Derecho de Familia III|5|DE-211, DE-200
+Derecho|DE-220|Derechos Humanos I|3|DE-210, EG-011
+Derecho|DE-221|Derechos Humanos II|4|DE-220, DE-210
+Psicología|PS-110|Psicología General I|4|EG-011
+Psicología|PS-111|Psicología General II|4|PS-110
+Psicología|PS-120|Psicología del Desarrollo I|4|PS-110, EG-011
+Psicología|PS-121|Psicología del Desarrollo II|3|PS-120, PS-110
+Psicología|PS-122|Psicología del Desarrollo III|4|PS-121
+Psicología|PS-130|Psicología Social|5|PS-120, EG-011
+Psicología|PS-140|Psicología Clínica I|5|PS-120
+Psicología|PS-141|Psicología Clínica II|5|PS-140
+Psicología|PS-142|Psicología Clínica III|4|PS-141, PS-130
+Psicología|PS-150|Psicometría I|4|PS-140, EG-011
+Psicología|PS-151|Psicometría II|3|PS-150
+Psicología|PS-152|Psicometría III|4|PS-151
+Psicología|PS-160|Psicología Educativa I|3|PS-150, PS-130, PS-110, EG-011
+Psicología|PS-161|Psicología Educativa II|4|PS-160, PS-150
+Psicología|PS-170|Neuropsicología I|3|PS-160, EG-011
+Psicología|PS-171|Neuropsicología II|3|PS-170
+Psicología|PS-172|Neuropsicología III|5|PS-171, PS-160
+Psicología|PS-180|Psicopatología I|4|PS-170, PS-130, PS-150, EG-011
+Psicología|PS-181|Psicopatología II|5|PS-180
+Psicología|PS-190|Psicología Organizacional I|5|PS-180, PS-150
+Psicología|PS-191|Psicología Organizacional II|4|PS-190, PS-180
+Psicología|PS-200|Métodos de Investigación en Psicología I|3|PS-190, EG-011
+Psicología|PS-201|Métodos de Investigación en Psicología II|4|PS-200
+Psicología|PS-210|Estadística para Psicología|4|PS-200, PS-130, EG-011
+Trabajo Social|TS-110|Introducción al Trabajo Social I|4|EG-011
+Trabajo Social|TS-111|Introducción al Trabajo Social II|3|TS-110
+Trabajo Social|TS-120|Trabajo Social de Casos I|4|EG-011
+Trabajo Social|TS-121|Trabajo Social de Casos II|3|TS-120
+Trabajo Social|TS-130|Trabajo Social de Grupos I|4|TS-120, TS-110, EG-011
+Trabajo Social|TS-131|Trabajo Social de Grupos II|4|TS-130
+Trabajo Social|TS-140|Trabajo Social Comunitario I|3|TS-130, TS-110, EG-011
+Trabajo Social|TS-141|Trabajo Social Comunitario II|4|TS-140
+Trabajo Social|TS-142|Trabajo Social Comunitario III|3|TS-141
+Trabajo Social|TS-150|Políticas Sociales I|4|TS-110, EG-011
+Trabajo Social|TS-151|Políticas Sociales II|4|TS-150
+Trabajo Social|TS-160|Investigación Social I|5|TS-150, TS-130
+Trabajo Social|TS-161|Investigación Social II|5|TS-160
+Trabajo Social|TS-162|Investigación Social III|5|TS-161
+Trabajo Social|TS-170|Trabajo Social Familiar|4|TS-140, TS-120
+Trabajo Social|TS-180|Gerencia Social|4|TS-130, TS-160
+Sociología|SC-110|Teoría Sociológica|5|EG-011
+Sociología|SC-120|Sociología Rural I|5|SC-110, EG-011
+Sociología|SC-121|Sociología Rural II|4|SC-120
+Sociología|SC-130|Sociología Urbana|4|SC-120, SC-110
+Sociología|SC-140|Métodos Cuantitativos Sociales I|3|SC-130, EG-011
+Sociología|SC-141|Métodos Cuantitativos Sociales II|3|SC-140
+Sociología|SC-150|Demografía I|3|SC-140, SC-130, EG-011
+Sociología|SC-151|Demografía II|5|SC-150
+Sociología|SC-160|Sociología de la Educación I|5|SC-150, EG-011
+Sociología|SC-161|Sociología de la Educación II|4|SC-160
+Sociología|SC-170|Antropología Social I|4|SC-160, EG-011
+Sociología|SC-171|Antropología Social II|4|SC-170
+Sociología|SC-180|Sociología del Trabajo I|5|SC-170, SC-120
+Sociología|SC-181|Sociología del Trabajo II|3|SC-180
+Administración de Empresas|PA-110|Introducción a la Administración I|5|EG-011
+Administración de Empresas|PA-111|Introducción a la Administración II|4|PA-110
+Administración de Empresas|PA-120|Contabilidad Básica I|4|PA-110, EG-011
+Administración de Empresas|PA-121|Contabilidad Básica II|3|PA-120
+Administración de Empresas|PA-130|Microeconomía I|3|PA-120, EG-011
+Administración de Empresas|PA-131|Microeconomía II|4|PA-130, PA-120
+Administración de Empresas|PA-132|Microeconomía III|4|PA-131, PA-120
+Administración de Empresas|PA-140|Macroeconomía I|3|PA-110, PA-120, EG-011
+Administración de Empresas|PA-141|Macroeconomía II|4|PA-140, PA-130
+Administración de Empresas|PA-142|Macroeconomía III|4|PA-141
+Administración de Empresas|PA-150|Mercadotecnia I|5|PA-140, EG-011
+Administración de Empresas|PA-151|Mercadotecnia II|4|PA-150, PA-140
+Administración de Empresas|PA-160|Finanzas I|4|PA-150, PA-140, EG-011
+Administración de Empresas|PA-161|Finanzas II|3|PA-160, PA-150
+Administración de Empresas|PA-162|Finanzas III|5|PA-161
+Administración de Empresas|PA-170|Administración de Recursos Humanos I|4|PA-160, EG-011
+Administración de Empresas|PA-171|Administración de Recursos Humanos II|4|PA-170
+Administración de Empresas|PA-180|Auditoría Administrativa I|4|PA-170, EG-011
+Administración de Empresas|PA-181|Auditoría Administrativa II|5|PA-180
+Administración de Empresas|PA-182|Auditoría Administrativa III|4|PA-181
+Administración de Empresas|PA-190|Administración de Operaciones|4|PA-180, PA-170, PA-130, EG-011
+Administración de Empresas|PA-200|Gestión Estratégica I|3|PA-190, PA-140
+Administración de Empresas|PA-201|Gestión Estratégica II|4|PA-200
+Administración de Empresas|PA-210|Comercio Internacional I|4|PA-200
+Administración de Empresas|PA-211|Comercio Internacional II|5|PA-210
+Administración de Empresas|PA-212|Comercio Internacional III|4|PA-211
+Administración de Empresas|PA-220|Emprendimiento|4|PA-210, PA-180
+Contaduría y Finanzas|CF-110|Contabilidad General I|5|EG-011
+Contaduría y Finanzas|CF-111|Contabilidad General II|4|CF-110
+Contaduría y Finanzas|CF-120|Contabilidad de Costos|4|CF-110, EG-011
+Contaduría y Finanzas|CF-130|Auditoría I|4|CF-120, CF-110, EG-011
+Contaduría y Finanzas|CF-131|Auditoría II|3|CF-130
+Contaduría y Finanzas|CF-140|Finanzas Corporativas I|4|CF-130, CF-110, CF-120
+Contaduría y Finanzas|CF-141|Finanzas Corporativas II|4|CF-140
+Contaduría y Finanzas|CF-150|Presupuestos I|5|CF-130
+Contaduría y Finanzas|CF-151|Presupuestos II|5|CF-150
+Contaduría y Finanzas|CF-160|Tributación I|5|CF-150, CF-140
+Contaduría y Finanzas|CF-161|Tributación II|4|CF-160
+Contaduría y Finanzas|CF-162|Tributación III|4|CF-161
+Contaduría y Finanzas|CF-170|Análisis Financiero I|4|CF-160, CF-130, EG-011
+Contaduría y Finanzas|CF-171|Análisis Financiero II|4|CF-170, CF-160
+Contaduría y Finanzas|CF-180|Mercado de Valores I|4|EG-011
+Contaduría y Finanzas|CF-181|Mercado de Valores II|3|CF-180, CF-170
+Contaduría y Finanzas|CF-182|Mercado de Valores III|4|CF-181
+Contaduría y Finanzas|CF-190|Contabilidad Gubernamental I|4|CF-180, EG-011
+Contaduría y Finanzas|CF-191|Contabilidad Gubernamental II|4|CF-190, CF-180
+Filosofía|FF-110|Introducción a la Filosofía I|4|EG-011
+Filosofía|FF-111|Introducción a la Filosofía II|4|FF-110
+Filosofía|FF-120|Lógica I|4|FF-110, EG-011
+Filosofía|FF-121|Lógica II|3|FF-120, FF-110
+Filosofía|FF-122|Lógica III|3|FF-121, FF-110
+Filosofía|FF-130|Ética|5|FF-120, EG-011
+Filosofía|FF-140|Filosofía Antigua I|3|FF-130
+Filosofía|FF-141|Filosofía Antigua II|3|FF-140, FF-130
+Filosofía|FF-150|Filosofía Moderna I|4|FF-140, FF-120, EG-011
+Filosofía|FF-151|Filosofía Moderna II|4|FF-150, FF-140
+Filosofía|FF-160|Epistemología|4|FF-150
+Filosofía|FF-170|Estética I|3|FF-160, FF-110, EG-011
+Filosofía|FF-171|Estética II|3|FF-170, FF-160
+Filosofía|FF-180|Filosofía Política I|3|FF-170, FF-150, FF-110, EG-011
+Filosofía|FF-181|Filosofía Política II|4|FF-180, FF-170
+Historia|HH-110|Historia de Honduras I|3|EG-011
+Historia|HH-111|Historia de Honduras II|4|HH-110
+Historia|HH-120|Historia de Centroamérica I|4|HH-110, EG-011
+Historia|HH-121|Historia de Centroamérica II|4|HH-120, HH-110
+Historia|HH-130|Historia Universal I|3|HH-120, HH-110
+Historia|HH-131|Historia Universal II|4|HH-130
+Historia|HH-140|Historia de América I|3|HH-130, HH-120, HH-110
+Historia|HH-141|Historia de América II|4|HH-140, HH-130
+Historia|HH-150|Historiografía I|5|HH-110, EG-011
+Historia|HH-151|Historiografía II|5|HH-150, HH-140
+Historia|HH-152|Historiografía III|4|HH-151
+Historia|HH-160|Historia Contemporánea I|4|HH-150, HH-130
+Historia|HH-161|Historia Contemporánea II|4|HH-160, HH-150
+Historia|HH-170|Metodología de la Investigación Histórica I|5|HH-160, HH-150, EG-011
+Historia|HH-171|Metodología de la Investigación Histórica II|5|HH-170
+Historia|HH-180|Historia del Arte|4|HH-170, HH-120
+Letras|LE-110|Literatura Hispanoamericana|5|EG-011
+Letras|LE-120|Literatura Hondureña I|4|LE-110, EG-011
+Letras|LE-121|Literatura Hondureña II|3|LE-120, LE-110
+Letras|LE-130|Lingüística I|5|LE-120, LE-110
+Letras|LE-131|Lingüística II|4|LE-130
+Letras|LE-140|Gramática I|3|EG-011
+Letras|LE-141|Gramática II|4|LE-140, LE-130
+Letras|LE-150|Redacción|4|LE-120, EG-011
+Letras|LE-160|Literatura Universal I|4|LE-150, LE-140, EG-011
+Letras|LE-161|Literatura Universal II|4|LE-160
+Letras|LE-170|Teoría Literaria I|4|LE-160, LE-150
+Letras|LE-171|Teoría Literaria II|3|LE-170, LE-160
+Letras|LE-180|Taller de Escritura I|4|LE-170
+Letras|LE-181|Taller de Escritura II|4|LE-180
+Lengua Inglesa|IN-110|Inglés Básico I|4|EG-011
+Lengua Inglesa|IN-111|Inglés Básico II|3|IN-110
+Lengua Inglesa|IN-120|Inglés Intermedio I|5|IN-110, EG-011
+Lengua Inglesa|IN-121|Inglés Intermedio II|3|IN-120, IN-110
+Lengua Inglesa|IN-122|Inglés Intermedio III|4|IN-121
+Lengua Inglesa|IN-130|Inglés Avanzado I|5|IN-110, EG-011
+Lengua Inglesa|IN-131|Inglés Avanzado II|4|IN-130, IN-120
+Lengua Inglesa|IN-132|Inglés Avanzado III|4|IN-131
+Lengua Inglesa|IN-140|Conversación en Inglés|4|IN-130, IN-110
+Lengua Inglesa|IN-150|Gramática Inglesa I|4|IN-140, IN-120, EG-011
+Lengua Inglesa|IN-151|Gramática Inglesa II|3|IN-150, IN-140
+Lengua Inglesa|IN-160|Redacción en Inglés I|4|IN-150, IN-110
+Lengua Inglesa|IN-161|Redacción en Inglés II|4|IN-160
+Lengua Inglesa|IN-170|Fonética Inglesa I|4|IN-160, IN-110
+Lengua Inglesa|IN-171|Fonética Inglesa II|5|IN-170
+Lengua Inglesa|IN-172|Fonética Inglesa III|4|IN-171
+Lengua Inglesa|IN-180|Traducción I|5|IN-170, IN-130, IN-110, EG-011
+Lengua Inglesa|IN-181|Traducción II|4|IN-180
