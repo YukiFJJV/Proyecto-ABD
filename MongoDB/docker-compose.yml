@@ -11,6 +11,31 @@ services:
       interval: 10s
       timeout: 5s
       retries: 10
+    restart: unless-stopped
+
+  # Puente: Postgres con mongo_fdw. Oracle (DG4ODBC) lo ve como una base Postgres
+  # y por debajo lee las colecciones de Mongo (mongo:27017 por la red interna).
+  puente:
+    build: ./puente
+    environment:
+      POSTGRES_DB: puente_mongo
+      POSTGRES_PASSWORD: password123
+      POSTGRES_HOST_AUTH_METHOD: trust
+    ports:
+      - "5434:5432"
+    volumes:
+      - puente_data:/var/lib/postgresql
+      - ./puente/init:/docker-entrypoint-initdb.d:ro
+    depends_on:
+      mongo:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d puente_mongo"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+    restart: unless-stopped
 
 volumes:
   mongo_data:
+  puente_data:
