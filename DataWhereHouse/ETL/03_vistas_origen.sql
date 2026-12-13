@@ -1,10 +1,10 @@
--- =====================================================================
--- Vistas de origen sobre los DB links (Postgres y Oracle fuente).
--- Por que existen: dentro de PL/SQL, Oracle resuelve los objetos remotos con el usuario del link
--- como esquema ("postgres"."tabla") y Postgres responde que esa relacion no existe. En una vista
--- (SQL normal) la consulta si funciona, y los procedimientos solo leen de estas vistas locales.
--- Ejecutar como dwh:  @03_vistas_origen.sql
--- =====================================================================
+
+
+
+
+
+
+
 SET DEFINE OFF;
 
 CREATE OR REPLACE VIEW v_pg_periodos AS
@@ -47,7 +47,7 @@ SELECT "id_seccion" AS id_seccion, "seccion" AS seccion, "hora_inicio" AS hora_i
   FROM "secciones"@lnk_pg_citus;
 
 
--- ---------- Oracle fuente (lnk_oracle_fuente) ----------
+
 CREATE OR REPLACE VIEW v_ora_centros AS
 SELECT id_centro, codigo_centro, id_ciudad_id_ciudad AS id_ciudad FROM centro_regional@lnk_oracle_fuente;
 
@@ -69,7 +69,7 @@ SELECT id_docente, codigo_docente, personas_id_persona AS id_persona FROM docent
 CREATE OR REPLACE VIEW v_ora_alumno AS
 SELECT numero_cuenta, personas_id_persona AS id_persona FROM alumno@lnk_oracle_fuente;
 
--- Prueba rapida: cada vista debe devolver filas
+
 SELECT 'v_pg_periodos' vista, COUNT(*) filas FROM v_pg_periodos UNION ALL
 SELECT 'v_pg_centros', COUNT(*) FROM v_pg_centros UNION ALL
 SELECT 'v_pg_facultades', COUNT(*) FROM v_pg_facultades UNION ALL

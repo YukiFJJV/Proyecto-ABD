@@ -1,15 +1,15 @@
--- =====================================================================
--- ETL de dimensiones (7 de los 15 procedimientos) - todos VOLATILES:
--- recargan la dimension completa con MERGE (conservan las claves sustitutas).
--- Orden de ejecucion: tiempo, periodo, centro_regional, clase, docente, estudiante, seccion
--- Requiere haber ejecutado antes 02_staging_y_utilidades.sql y 02b_vistas_origen.sql
--- Ejecutar como dwh:  @07_etl_dimensiones.sql
--- =====================================================================
+
+
+
+
+
+
+
 SET DEFINE OFF;
 
--- ---------------------------------------------------------------------
--- 1) etl_dim_tiempo  (generada, sin fuente)
--- ---------------------------------------------------------------------
+
+
+
 CREATE OR REPLACE PROCEDURE etl_dim_tiempo AS
   c_proc CONSTANT VARCHAR2(60) := 'etl_dim_tiempo';
   v_log  NUMBER;
@@ -47,9 +47,9 @@ EXCEPTION
 END etl_dim_tiempo;
 /
 
--- ---------------------------------------------------------------------
--- 2) etl_dim_periodo  (Postgres: periodos_academicos)
--- ---------------------------------------------------------------------
+
+
+
 CREATE OR REPLACE PROCEDURE etl_dim_periodo AS
   c_proc CONSTANT VARCHAR2(60) := 'etl_dim_periodo';
   v_log   NUMBER;
@@ -95,10 +95,10 @@ EXCEPTION
 END etl_dim_periodo;
 /
 
--- ---------------------------------------------------------------------
--- 3) etl_dim_centro_regional  (Postgres: centros_regionales + Oracle: centro_regional, ciudades, departamentos; el cruce se hace por nombre<->codigo porque los ids difieren)
---    El enriquecimiento con Oracle (codigo, ciudad, departamento) se une por id; si el id no coincide, queda NULL.
--- ---------------------------------------------------------------------
+
+
+
+
 CREATE OR REPLACE PROCEDURE etl_dim_centro_regional AS
   c_proc CONSTANT VARCHAR2(60) := 'etl_dim_centro_regional';
   v_log   NUMBER;
@@ -170,9 +170,9 @@ EXCEPTION
 END etl_dim_centro_regional;
 /
 
--- ---------------------------------------------------------------------
--- 4) etl_dim_clase  (Postgres: clases + facultades; la facultad queda desnormalizada)
--- ---------------------------------------------------------------------
+
+
+
 CREATE OR REPLACE PROCEDURE etl_dim_clase AS
   c_proc CONSTANT VARCHAR2(60) := 'etl_dim_clase';
   v_log   NUMBER;
@@ -221,10 +221,10 @@ EXCEPTION
 END etl_dim_clase;
 /
 
--- ---------------------------------------------------------------------
--- 5) etl_dim_docente  (Postgres: docentes + usuarios; Oracle: docentes, personas, generos)
---    Nombre y centro vienen de Postgres; codigo_docente y genero, de Oracle (union por id del docente).
--- ---------------------------------------------------------------------
+
+
+
+
 CREATE OR REPLACE PROCEDURE etl_dim_docente AS
   c_proc CONSTANT VARCHAR2(60) := 'etl_dim_docente';
   v_log   NUMBER;
@@ -261,8 +261,8 @@ BEGIN
 
   SELECT COUNT(*) INTO v_antes FROM dim_docente;
 
-  -- Conformacion (opcion A): se empareja el N-esimo docente de Postgres con el N-esimo de Oracle,
-  -- ordenando ambos por fecha de nacimiento y primer nombre (datos que comparten las dos fuentes).
+  
+  
   MERGE INTO dim_docente d
   USING (SELECT LOWER(TRIM(pd.id)) AS docente_id,
                 od.id        AS docente_id_ora,
@@ -306,10 +306,10 @@ EXCEPTION
 END etl_dim_docente;
 /
 
--- ---------------------------------------------------------------------
--- 6) etl_dim_estudiante  (Postgres: estudiantes + usuarios; Oracle: alumno, personas, generos)
---    La llave de negocio es el numero de cuenta (igual en Postgres, Oracle y Mongo).
--- ---------------------------------------------------------------------
+
+
+
+
 CREATE OR REPLACE PROCEDURE etl_dim_estudiante AS
   c_proc CONSTANT VARCHAR2(60) := 'etl_dim_estudiante';
   v_log   NUMBER;
@@ -346,8 +346,8 @@ BEGIN
 
   SELECT COUNT(*) INTO v_antes FROM dim_estudiante;
 
-  -- Conformacion (opcion A): las dos poblaciones de 30000 estudiantes no comparten llave.
-  -- Se empareja el N-esimo numero de cuenta de Postgres con el N-esimo de Oracle (orden por cuenta).
+  
+  
   MERGE INTO dim_estudiante d
   USING (SELECT pe.numero_cuenta,
                 oa.numero_cuenta AS numero_cuenta_ora,
@@ -386,9 +386,9 @@ EXCEPTION
 END etl_dim_estudiante;
 /
 
--- ---------------------------------------------------------------------
--- 7) etl_dim_seccion (secciones de Postgres + clases ofertadas de Oracle, que son las secciones de Mongo)  (Postgres: secciones; requiere dim_clase, dim_docente y dim_centro_regional ya cargadas)
--- ---------------------------------------------------------------------
+
+
+
 CREATE OR REPLACE PROCEDURE etl_dim_seccion AS
   c_proc CONSTANT VARCHAR2(60) := 'etl_dim_seccion';
   v_log   NUMBER;

@@ -1,17 +1,17 @@
--- =====================================================================
--- 07: los 8 ETL de hechos (5 incrementales + 3 volatiles) con sus tablas agg_*.
--- Ejecutar como dwh despues de 05 y 07:  @08_etl_hechos.sql
--- Patron: (1) lee de las vistas locales v_pg_/v_ora_/v_mdb_ hacia tablas de staging,
---         (2) resuelve las llaves contra las dimensiones (desconocido = 0),
---         (3) carga el hecho, (4) recalcula su tabla agg_* completa, (5) COMMIT y log.
--- Incrementales: solo traen filas con fecha >= ultima marca y no repiten las que ya existen.
--- Volatiles: borran y recargan la tabla completa.
--- =====================================================================
+
+
+
+
+
+
+
+
+
 SET DEFINE OFF;
 
--- ---------------------------------------------------------------------
--- 1) etl_fact_matricula  INCREMENTAL por fecha_registro (Postgres estudiantes_x_secciones)
--- ---------------------------------------------------------------------
+
+
+
 CREATE OR REPLACE PROCEDURE etl_fact_matricula AS
   c_proc CONSTANT VARCHAR2(60) := 'etl_fact_matricula';
   v_log    NUMBER;
@@ -47,7 +47,7 @@ BEGIN
   SELECT MAX(fecha) INTO v_max FROM stg_matricula;
   IF v_max IS NOT NULL THEN pkg_etl.guardar_marca(c_proc, CAST(v_max AS TIMESTAMP)); END IF;
 
-  -- Resumen: matriculas por periodo, centro, clase y docente
+  
   DELETE FROM agg_matricula_periodo;
   INSERT INTO agg_matricula_periodo (periodo_key, centro_key, clase_key, docente_key,
                                      total_matriculas, total_estudiantes, total_secciones)
@@ -67,9 +67,9 @@ EXCEPTION
 END etl_fact_matricula;
 /
 
--- ---------------------------------------------------------------------
--- 2) etl_fact_evaluacion  INCREMENTAL por creado_en (Mongo evaluaciones)
--- ---------------------------------------------------------------------
+
+
+
 CREATE OR REPLACE PROCEDURE etl_fact_evaluacion AS
   c_proc CONSTANT VARCHAR2(60) := 'etl_fact_evaluacion';
   v_log    NUMBER;
@@ -106,7 +106,7 @@ BEGIN
   SELECT MAX(CAST(creado_en AS TIMESTAMP)) INTO v_max FROM stg_mdb_evaluaciones;
   IF v_max IS NOT NULL THEN pkg_etl.guardar_marca(c_proc, v_max); END IF;
 
-  -- Resumen: rendimiento de cada estudiante por periodo
+  
   DELETE FROM agg_rendimiento_estudiante_periodo;
   INSERT INTO agg_rendimiento_estudiante_periodo (estudiante_key, periodo_key, clases_cursadas, aprobadas, reprobadas,
                                                   con_reposicion, promedio_nota, nota_minima, nota_maxima)
@@ -128,9 +128,9 @@ EXCEPTION
 END etl_fact_evaluacion;
 /
 
--- ---------------------------------------------------------------------
--- 3) etl_fact_parcial  INCREMENTAL por fecha del parcial (Mongo evaluaciones.parciales)
--- ---------------------------------------------------------------------
+
+
+
 CREATE OR REPLACE PROCEDURE etl_fact_parcial AS
   c_proc CONSTANT VARCHAR2(60) := 'etl_fact_parcial';
   v_log    NUMBER;
@@ -162,7 +162,7 @@ BEGIN
   SELECT MAX(CAST(fecha AS TIMESTAMP)) INTO v_max FROM stg_mdb_parciales;
   IF v_max IS NOT NULL THEN pkg_etl.guardar_marca(c_proc, v_max); END IF;
 
-  -- Resumen: rendimiento por seccion (necesita fact_evaluacion cargado antes)
+  
   DELETE FROM agg_rendimiento_seccion;
   INSERT INTO agg_rendimiento_seccion (seccion_key, periodo_key, clase_key, docente_key, total_estudiantes, aprobados,
                                        reprobados, tasa_aprobacion, promedio_nota_final,
@@ -193,9 +193,9 @@ EXCEPTION
 END etl_fact_parcial;
 /
 
--- ---------------------------------------------------------------------
--- 4) etl_fact_valoracion_docente  INCREMENTAL por cerrada_en (Mongo valoraciones_docentes)
--- ---------------------------------------------------------------------
+
+
+
 CREATE OR REPLACE PROCEDURE etl_fact_valoracion_docente AS
   c_proc CONSTANT VARCHAR2(60) := 'etl_fact_valoracion_docente';
   v_log    NUMBER;
@@ -236,7 +236,7 @@ BEGIN
   SELECT MAX(CAST(cerrada_en AS TIMESTAMP)) INTO v_max FROM stg_mdb_valoraciones;
   IF v_max IS NOT NULL THEN pkg_etl.guardar_marca(c_proc, v_max); END IF;
 
-  -- Resumen: desempeno del docente por periodo (valoracion + rendimiento de sus estudiantes; usa agg_rendimiento_seccion)
+  
   DELETE FROM agg_docente_periodo;
   INSERT INTO agg_docente_periodo (docente_key, periodo_key, total_secciones, total_estudiantes, tasa_aprobacion,
                                    promedio_nota_estudiantes, valoracion_promedio, total_respondieron,
@@ -263,9 +263,9 @@ EXCEPTION
 END etl_fact_valoracion_docente;
 /
 
--- ---------------------------------------------------------------------
--- 5) etl_fact_bitacora_nota  INCREMENTAL por fecha (Mongo bitacora_calificaciones)
--- ---------------------------------------------------------------------
+
+
+
 CREATE OR REPLACE PROCEDURE etl_fact_bitacora_nota AS
   c_proc CONSTANT VARCHAR2(60) := 'etl_fact_bitacora_nota';
   v_log    NUMBER;
@@ -300,7 +300,7 @@ BEGIN
   SELECT MAX(CAST(fecha AS TIMESTAMP)) INTO v_max FROM stg_mdb_bitacora;
   IF v_max IS NOT NULL THEN pkg_etl.guardar_marca(c_proc, v_max); END IF;
 
-  -- Resumen: cambios de nota por periodo, clase y tipo
+  
   DELETE FROM agg_bitacora_periodo;
   INSERT INTO agg_bitacora_periodo (periodo_key, clase_key, tipo, total_cambios, suma_diferencia, promedio_diferencia)
   SELECT periodo_key, clase_key, tipo, COUNT(*), SUM(diferencia), ROUND(AVG(diferencia), 2)
@@ -318,9 +318,9 @@ EXCEPTION
 END etl_fact_bitacora_nota;
 /
 
--- ---------------------------------------------------------------------
--- 6) etl_fact_historial_clase  VOLATIL, recarga completa (Oracle alumons_clases)
--- ---------------------------------------------------------------------
+
+
+
 CREATE OR REPLACE PROCEDURE etl_fact_historial_clase AS
   c_proc CONSTANT VARCHAR2(60) := 'etl_fact_historial_clase';
   v_log    NUMBER;
@@ -349,7 +349,7 @@ BEGIN
     LEFT JOIN dim_seccion s      ON s.seccion_id = LOWER(TRIM(a.id_clase));
   v_ins := SQL%ROWCOUNT;
 
-  -- Resumen: historial aprobado/reprobado por clase (solo clases ya terminadas)
+  
   DELETE FROM agg_historial_clase;
   INSERT INTO agg_historial_clase (clase_key, total_cursos, aprobados, reprobados, tasa_aprobacion)
   SELECT clase_key, COUNT(*), SUM(es_aprobada),
@@ -369,9 +369,9 @@ EXCEPTION
 END etl_fact_historial_clase;
 /
 
--- ---------------------------------------------------------------------
--- 7) etl_fact_contrato_docente  VOLATIL, recarga completa (Oracle contratos)
--- ---------------------------------------------------------------------
+
+
+
 CREATE OR REPLACE PROCEDURE etl_fact_contrato_docente AS
   c_proc CONSTANT VARCHAR2(60) := 'etl_fact_contrato_docente';
   v_log    NUMBER;
@@ -406,7 +406,7 @@ BEGIN
     LEFT JOIN dim_docente d     ON d.docente_id_ora = c.id_docente;
   v_ins := SQL%ROWCOUNT;
 
-  -- Resumen: planilla por centro y tipo de contrato
+  
   DELETE FROM agg_planilla_centro;
   INSERT INTO agg_planilla_centro (centro_key, tipo_contrato, total_docentes, salario_total, salario_promedio,
                                    salario_minimo, salario_maximo)
@@ -426,9 +426,9 @@ EXCEPTION
 END etl_fact_contrato_docente;
 /
 
--- ---------------------------------------------------------------------
--- 8) etl_fact_expediente_estudiante  VOLATIL, recarga completa (Mongo expedientes_academicos)
--- ---------------------------------------------------------------------
+
+
+
 CREATE OR REPLACE PROCEDURE etl_fact_expediente_estudiante AS
   c_proc CONSTANT VARCHAR2(60) := 'etl_fact_expediente_estudiante';
   v_log    NUMBER;
@@ -451,7 +451,7 @@ BEGIN
     JOIN dim_estudiante e ON e.numero_cuenta_ora = TRIM(m.estudiante_id);
   v_ins := SQL%ROWCOUNT;
 
-  -- Resumen: estudiantes por cohorte (anio de ingreso), centro y estado academico
+  
   DELETE FROM agg_expediente_cohorte;
   INSERT INTO agg_expediente_cohorte (centro_key, anio_ingreso, estado_academico, total_estudiantes, iag_promedio, promedio_aprobadas)
   SELECT NVL(e.centro_key, 0), NVL(e.anio_ingreso, 0), f.estado_academico, COUNT(*),

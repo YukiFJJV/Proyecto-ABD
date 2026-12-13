@@ -1,16 +1,16 @@
--- =====================================================================
--- 05: vistas locales para los ETL de hechos (Postgres matricula, Oracle y Mongo).
--- Ejecutar como dwh:  @04_vistas_hechos.sql
--- =====================================================================
+
+
+
+
 SET DEFINE OFF;
 
--- ---------- Postgres ----------
+
 CREATE OR REPLACE VIEW v_pg_matricula AS
 SELECT "id_estudiante" AS id_estudiante, "id_seccion" AS id_seccion,
        "fecha_registro" AS fecha_registro, "periodos_academicos_id_periodo" AS id_periodo
   FROM "estudiantes_x_secciones"@lnk_pg_citus;
 
--- ---------- Oracle fuente ----------
+
 CREATE OR REPLACE VIEW v_ora_asignatura AS
 SELECT id_asignatura, codigo_asignatura, nombre_asignatura FROM asignatura@lnk_oracle_fuente;
 
@@ -35,7 +35,7 @@ SELECT id_contrato, salario, fecha_contratacion, fecha_fin_contrato,
        tipos_contratos_id_contrato AS id_tipo_contrato
   FROM contratos@lnk_oracle_fuente;
 
--- ---------- Mongo (vistas aplanadas del puente, via lnk_mongo) ----------
+
 CREATE OR REPLACE VIEW v_mdb_evaluaciones AS
 SELECT "evaluacion_id" AS evaluacion_id, "periodo_id" AS periodo_id, "seccion_id" AS seccion_id,
        "clase_id" AS clase_id, "clase_codigo" AS clase_codigo, "estudiante_id" AS estudiante_id,
@@ -70,7 +70,7 @@ SELECT "bitacora_id" AS bitacora_id, "tipo" AS tipo, "periodo_id" AS periodo_id,
        "nota_anterior" AS nota_anterior, "nota_nueva" AS nota_nueva, "fecha" AS fecha
   FROM "vw_bitacora"@lnk_mongo;
 
--- Prueba rapida: cada vista debe devolver filas
+
 SELECT 'v_pg_matricula' vista, COUNT(*) filas FROM v_pg_matricula UNION ALL
 SELECT 'v_ora_asignatura', COUNT(*) FROM v_ora_asignatura UNION ALL
 SELECT 'v_ora_clases', COUNT(*) FROM v_ora_clases UNION ALL

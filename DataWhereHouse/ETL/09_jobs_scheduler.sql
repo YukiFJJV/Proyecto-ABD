@@ -1,15 +1,15 @@
--- =====================================================================
--- 09: Oracle Scheduler - un job por ETL (15 jobs), escalonados cada noche.
---   01:00-01:30  dimensiones (volatiles)   -> deben ir antes que los hechos
---   02:00-02:40  hechos incrementales      -> evaluacion antes de parcial, y parcial antes de valoracion
---   03:00-03:10  hechos volatiles
--- Ejecutar como dwh:  @09_jobs_scheduler.sql
--- Requiere el privilegio CREATE JOB (si da ORA-01031, ver abajo).
--- =====================================================================
+
+
+
+
+
+
+
+
 SET SERVEROUTPUT ON
 SET LINESIZE 200
 
--- Si ya existian, se borran para poder repetir el script
+
 BEGIN
   FOR j IN (SELECT job_name FROM user_scheduler_jobs WHERE job_name LIKE 'JOB\_ETL\_%' ESCAPE '\') LOOP
     DBMS_SCHEDULER.DROP_JOB(j.job_name, force => TRUE);

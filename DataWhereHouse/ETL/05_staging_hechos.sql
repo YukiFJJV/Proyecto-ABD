@@ -1,8 +1,8 @@
--- =====================================================================
--- 06: tablas de staging (temporales) para los ETL de hechos y para las secciones de Oracle.
--- Ejecutar como dwh, ANTES de crear los ETL (07 y 08):  @05_staging_hechos.sql
--- Los ids llegan por el gateway con relleno, por eso son VARCHAR2 anchos y los ETL aplican TRIM.
--- =====================================================================
+
+
+
+
+
 CREATE GLOBAL TEMPORARY TABLE stg_ora_clases (id_clase VARCHAR2(36), id_asignatura VARCHAR2(36), id_docente VARCHAR2(36)) ON COMMIT DELETE ROWS;
 CREATE GLOBAL TEMPORARY TABLE stg_ora_asignatura (id VARCHAR2(36), codigo VARCHAR2(50)) ON COMMIT DELETE ROWS;
 CREATE GLOBAL TEMPORARY TABLE stg_ora_estados (id VARCHAR2(36), nombre VARCHAR2(50)) ON COMMIT DELETE ROWS;
