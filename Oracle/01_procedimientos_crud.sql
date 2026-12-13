@@ -483,12 +483,12 @@ CREATE OR REPLACE PROCEDURE sp_clase_listar (p_id_asignatura IN VARCHAR2 DEFAULT
 BEGIN
   OPEN o_cursor FOR
     SELECT c.id_clase, c.codigo_clase, c.asignatura_id_asignatura AS id_asignatura, a.nombre_asignatura,
-           c.docentes_id_docente AS id_docente, d.codigo_docente, c.cupos_maximos, c.periodo_academico
-      FROM clases c
-      JOIN asignatura a ON a.id_asignatura = c.asignatura_id_asignatura
-      JOIN docentes d   ON d.id_docente = c.docentes_id_docente
-     WHERE p_id_asignatura IS NULL OR c.asignatura_id_asignatura = p_id_asignatura
-     ORDER BY c.codigo_clase;
+            c.docentes_id_docente AS id_docente, d.codigo_docente, c.cupos_maximos, c.periodo_academico
+        FROM clases c
+        JOIN asignatura a ON a.id_asignatura = c.asignatura_id_asignatura
+        JOIN docentes d   ON d.id_docente = c.docentes_id_docente
+      WHERE p_id_asignatura IS NULL OR c.asignatura_id_asignatura = p_id_asignatura
+      ORDER BY c.codigo_clase;
 END sp_clase_listar;
 /
 
